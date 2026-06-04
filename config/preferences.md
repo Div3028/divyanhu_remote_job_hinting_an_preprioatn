@@ -16,29 +16,45 @@ Priority order (top = sabse pehle dhoondo):
 Main inme se chahta hoon (apna order/cross-out karo): <full-time remote / freelance / internship / koi bhi>
 
 ## 2. Roles I want (kaunsi job)
-- Primary role: <e.g. Frontend Developer / Data Analyst / ...>
-- Also open to: <e.g. QA, Support Engineer, ...>
+DECIDED: **Search ALL 3 tracks, then decide by fit + pay** (chosen 2026-06-04):
+1. Data Science / Analyst (Python, SQL, Power BI, Tableau, ML)
+2. Full-stack / Web Dev (React, Next.js, TypeScript, Supabase)
+3. AI / Backend (FastAPI, Python, ML)
+- Also open to: <add if any>
 - NOT interested in: <e.g. sales, night-only shifts, ...>
 
 ## 3. My core skills (abhi jo aata hai)
-- <skill 1 — e.g. Python (intermediate)>
-- <skill 2 — e.g. React (beginner)>
-- <skill 3>
-> Tip: detail resume me bhi hai, par yahan top 5-10 likh do.
+- Python (partial — kaam chal jaata hai, interview me defend kar sakta hoon basics)
+- SQL (partial)
+- Pandas (partial)
+- N8N automation (solid — real production pipelines banaye hain CarCID me)
+- Git (partial)
+- Machine Learning / scikit-learn (touched — basics pata hain)
+- Agentic AI / LLM workflows (partial — n8n + DeepSeek NLP used in prod)
+- MS Excel (touched)
+- NLP / sentiment classification (partial — n8n + DeepSeek pipeline)
+- Business / competitor analysis (partial — Adventure Bag Club internship)
 
 ## 4. Experience level
-- Total experience: <e.g. fresher / 1 year / ...>
-- Current/last work: <e.g. Shiva Electrical — see my-data/business-shiva-electrical/>
+- Total experience: 2 internships (approx 1–1.5 years combined)
+- **Software Engineering Intern – Founder's Office, CarCID (2024–2025)**
+  - Built AI-powered products + automation workflows for car inspection startup
+  - N8N pipelines: Reddit & Google Review sentiment analysis (DeepSeek NLP), auto-reply generation
+  - Fast-paced founder-led environment
+- **Business Development Intern – The Adventure Bag Club**
+  - Competitor KPI analysis + consumer behaviour reports
+  - Contributed to 5% uplift in product sales
 
 ## 5. Money & logistics
-- Expected pay: <e.g. $1500/mo, or ₹X LPA, or "negotiable">
-- Hours available: <e.g. full-time / 20 hrs week>
-- Timezone I can work: <e.g. IST, can overlap US evenings>
-- Notice period: <e.g. immediate>
+- Expected pay (US Remote): minimum $5/hr or $500/month (flexible for right opportunity)
+- Expected pay (India/other): negotiable
+- Hours available: full-time preferred
+- Timezone I can work: IST; can overlap US evenings/nights if needed
+- Notice period: immediate
 
 ## 6. Location & work auth
-- Based in: <City, India>
-- Work authorization: <India citizen, remote-only / no visa>
+- Based in: India
+- Work authorization: India citizen, remote-only, no visa sponsorship needed
 
 ## 7. Hard filters (must / must-not)
 - MUST: <e.g. fully remote, English-only>

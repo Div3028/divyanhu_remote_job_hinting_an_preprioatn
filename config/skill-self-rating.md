@@ -17,50 +17,54 @@
 ## A. From your RESUME (Data Science track)
 | Skill | Rating | Notes (kahan use kiya / kitna confident) |
 |-------|:------:|------|
-| Python | [ ] | |
-| SQL / MySQL | [ ] | |
-| Pandas | [ ] | |
-| NumPy | [ ] | |
-| Matplotlib / Seaborn | [ ] | |
-| Machine Learning (scikit-learn) | [ ] | |
-| EDA (exploratory analysis) | [ ] | |
-| Power BI | [ ] | |
-| Tableau | [ ] | |
-| MS Excel | [ ] | |
-| Statistics | [ ] | |
-| DSA / Algorithms | [ ] | |
-| OOPs | [ ] | |
-| DBMS | [ ] | |
-| HTML / CSS | [ ] | |
-| Git | [ ] | |
+| Python | [ P ] | |
+| SQL / MySQL | [ P ] | |
+| Pandas | [ P ] | |
+| NumPy | [ P ] | |
+| Matplotlib / Seaborn | [ T ] | |
+| Machine Learning (scikit-learn) | [ T ] | |
+| EDA (exploratory analysis) | [ T ] | |
+| Power BI | [ T ] | |
+| Tableau | [ T ] | |
+| MS Excel | [ T ] | |
+| Statistics | [ T ] | |
+| DSA / Algorithms | [ T ] | |
+| OOPs | [ T ] | |
+| DBMS | [ T ] | |
+| HTML / CSS | [ N ] | |
+| Git | [ T ] | |
 
 ## B. From your GITHUB repos (Full-stack / AI track — mostly recent)
 | Skill | Rating | Notes |
 |-------|:------:|------|
-| TypeScript | [ ] | shiva-electricals — kitna khud likha vs AI? |
-| React 19 | [ ] | |
-| Next.js (App Router) | [ ] | |
-| Tailwind CSS | [ ] | |
-| Supabase / Postgres | [ ] | |
-| REST API design | [ ] | |
-| FastAPI | [ ] | APIQuest, Fastapi-crud-book |
-| Auth / security (RLS, bcrypt) | [ ] | |
-| PWA / Capacitor (Android) | [ ] | |
-| Testing (Vitest / Playwright) | [ ] | |
-| PDF generation (jsPDF) | [ ] | |
-| Zod / validation | [ ] | |
-| Firebase Cloud Messaging | [ ] | |
+| TypeScript | [ N ] | shiva-electricals — kitna khud likha vs AI? |
+| React 19 | [N ] | |
+| Next.js (App Router) | [ N] | |
+| Tailwind CSS | [N ] | |
+| Supabase / Postgres | [ N] | |
+| REST API design | [N ] | |
+| FastAPI | [ N] | APIQuest, Fastapi-crud-book |
+| Auth / security (RLS, bcrypt) | [N ] | |
+| PWA / Capacitor (Android) | [N ] | |
+| Testing (Vitest / Playwright) | [N ] | |
+| PDF generation (jsPDF) | [ N] | |
+| Zod / validation | [N ] | |
+| Firebase Cloud Messaging | [ N] | |
 
 ## C. Soft / business skills (Shiva Electricals + internship)
 | Skill | Rating | Notes |
 |-------|:------:|------|
-| Business operations / management | [ ] | |
-| Customer handling | [ ] | |
-| Billing / inventory ops | [ ] | |
-| Market research / competitor analysis | [ ] | |
-| English communication (written) | [ ] | |
-| English communication (spoken/interview) | [ ] | |
+| Business operations / management | [ P ] | |
+| Customer handling | [ P ] | |
+| Billing / inventory ops | [ P ] | |
+| Market research / competitor analysis | [ P ] | |
+| English communication (written) | [ P ] | |
+| English communication (spoken/interview) | [ P ] | |
 
 ---
-## Anything else you know that's NOT listed above:
-- 
+## D. Automation / AI (from internship — CarCID)
+| Skill | Rating | Notes |
+|-------|:------:|------|
+| N8N (automation pipelines) | [ S ] | Production pipelines at CarCID — Reddit, Google Review analysis |
+| Agentic AI / LLM workflows | [ P ] | DeepSeek NLP in n8n, sentiment classification + auto-reply |
+| Prompt engineering | [ P ] | Used in n8n + DeepSeek pipelines |
