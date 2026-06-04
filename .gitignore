@@ -1,0 +1,14 @@
+# Secrets — kabhi commit mat karo
+config/secrets.local.md
+*.local.md
+.env
+*.key
+
+# Personal data (private rakho — apni marzi se hatao agar private repo hai)
+my-data/**/*.pdf
+my-data/**/*.docx
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
