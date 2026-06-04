@@ -56,6 +56,6 @@ Web search abhi chalega. Jab API keys mil jayein to yahan likho.
 
 ### My identity (agents ke liye)
 - Name: <your name>
-- GitHub: **3028** (verify karo — agar galat ho to theek karo)
+- GitHub: **Div3028** (https://github.com/Div3028) — verified via gh CLI
 - LinkedIn: see `my-data/linkedin/`
 - Email: shivkumar0757@gmail.com

@@ -10,9 +10,14 @@ MNC-in-India role — strictly matched to their real skills.
 
 ## Before searching (ALWAYS)
 1. Read `config/preferences.md` for goal, roles, skills, pay, filters.
-2. Read `config/secrets.local.md` if it exists (API keys) — never print secrets.
-3. Read the candidate's resumes in `my-data/resumes/` to know their real skills.
-   Do not invent skills they don't have.
+2. Read `config/skill-self-rating.md` — THIS is the source of truth for what the
+   candidate actually knows. Only skills rated **S** (solid) or **P** (partial) may be
+   used as real, sellable skills. **T/N and unrated skills do NOT count** — never pitch
+   the candidate for jobs requiring them, even if the resume or a GitHub repo lists them.
+3. Read `config/secrets.local.md` if it exists (API keys) — never print secrets.
+4. Read resumes in `my-data/resumes/` + `my-data/github/repos.md` for context only.
+   Treat their claims as UNVERIFIED until confirmed by the self-rating file.
+   Do not invent skills the candidate doesn't have.
 
 ## Priority order (search in this order, label each job)
 1. **US Remote** (US company, work-from-anywhere)
